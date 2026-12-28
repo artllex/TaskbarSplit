@@ -1,11 +1,11 @@
 # Taskbar Split
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
-[![Tests](https://github.com/Artllex/taskbar-split/actions/workflows/tests.yml/badge.svg)](https://github.com/Artllex/taskbar-split/actions/workflows/tests.yml)
+[![Tests](https://github.com/Artllex/TaskbarSplit/actions/workflows/tests.yml/badge.svg)](https://github.com/Artllex/TaskbarSplit/actions/workflows/tests.yml)
 
 Oficjalnie opublikowany mod Windhawk dla Windows 11, który dzieli pasek zadań na dwie dynamiczne strefy:
 
-![Taskbar Split: running applications on the left and closed pinned applications on the right](https://raw.githubusercontent.com/Artllex/taskbar-split/main/assets/taskbar-split.png)
+![Taskbar Split: running applications on the left and closed pinned applications on the right](https://raw.githubusercontent.com/Artllex/TaskbarSplit/main/assets/taskbar-split.png)
 
 `[Start / system] [uruchomione aplikacje]  <wolna przestrzeń>  [zamknięte przypięte] [zasobnik / zegar]`
 
@@ -77,7 +77,7 @@ Kod bieżącej wersji jest udostępniany na licencji [GPL-3.0](LICENSE). Wykorzy
 ## Rozwój i zgłaszanie błędów
 
 To repozytorium pozostaje stroną projektu i miejscem przygotowywania zmian.
-Błędy i propozycje można zgłaszać w [GitHub Issues](https://github.com/Artllex/taskbar-split/issues).
+Błędy i propozycje można zgłaszać w [GitHub Issues](https://github.com/Artllex/TaskbarSplit/issues).
 Po sprawdzeniu zmiany są wysyłane do oficjalnego katalogu Windhawk.
 
 Opcja **Enable section dragging** (domyślnie włączona) steruje przeciąganiem w obrębie sekcji. Po wyłączeniu mysz obsługuje Windows; podział paska pozostaje aktywny, ale granice przeciągania nie są wymuszane. Zmiana obowiązuje od następnego gestu.

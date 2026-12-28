@@ -39,7 +39,7 @@ The submitter confirmed on Windows that left/right dragging works (0.3.14) and W
 
 ## Screenshot
 
-![Taskbar Split: running applications on the left and closed pinned applications on the right](https://raw.githubusercontent.com/Artllex/taskbar-split/main/assets/taskbar-split.png)
+![Taskbar Split: running applications on the left and closed pinned applications on the right](https://raw.githubusercontent.com/Artllex/TaskbarSplit/main/assets/taskbar-split.png)
 
 Actual screenshot supplied by the submitter, including the small margin above the taskbar.
 
