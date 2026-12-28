@@ -1,5 +1,14 @@
 # Historia zmian
 
+## 0.3.23
+
+- Dodano obsługę struktury paska zadań w Windows 11 build 26300. Mod rozpoznaje nową lokalizację ramki paska i zostawia miejsce na zasobnik systemowy. Dziękujemy [mgamerszone](https://github.com/artllex/TaskbarSplit/pull/1).
+- Znane ograniczenie: przy motywie WindowGlass (Split) w Taskbar Styler ikony mogą znikać po zmianie układu.
+
+## 0.3.22
+
+- Poprawiono położenie menu po kliknięciu prawym przyciskiem myszy na głównym pasku. Jeśli symbol funkcji menu jest niedostępny, podział paska nadal działa.
+
 ## 0.3.18
 
 - Opublikowano mod w oficjalnym katalogu Windhawk.
