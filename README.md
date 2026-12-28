@@ -9,7 +9,9 @@ Oficjalnie opublikowany mod Windhawk dla Windows 11, który dzieli pasek zadań 
 
 `[Start / system] [uruchomione aplikacje]  <wolna przestrzeń>  [zamknięte przypięte] [zasobnik / zegar]`
 
-Gdy przypięta aplikacja zostaje uruchomiona, jej przycisk przechodzi do lewej strefy. Po zamknięciu wraca do prawej. Mod nie odpina aplikacji i nie modyfikuje zapisanej przez Windows kolejności przypięć — zmienia wyłącznie bieżący układ wizualny paska.
+Domyślnie uruchomione aplikacje są po lewej. Od wersji 0.3.24 opcja **Running apps on the right** zamienia sekcje miejscami.
+
+Gdy przypięta aplikacja zostaje uruchomiona, jej przycisk przechodzi do sekcji uruchomionych aplikacji. Po zamknięciu wraca do sekcji przypiętych. Mod nie odpina aplikacji i nie modyfikuje zapisanej przez Windows kolejności przypięć — zmienia wyłącznie bieżący układ wizualny paska.
 
 ## Instalacja
 
@@ -27,11 +29,12 @@ Jeśli układ nie odświeży się od razu, w Windhawk wyłącz i ponownie włąc
 
 ## Ustawienia
 
+- **Running apps on the right** — włącz i zapisz ustawienia, aby umieścić uruchomione aplikacje po prawej, a zamknięte przypięte po lewej. Domyślnie wyłączone.
 - **Left edge padding** — odstęp pierwszego elementu od lewej krawędzi.
-- **Gap after system buttons** — odstęp pomiędzy Start/Wyszukaj/Widok zadań a uruchomionymi aplikacjami.
+- **Gap after system buttons** — odstęp pomiędzy Start/Wyszukaj/Widok zadań a lewą grupą.
 - **Gap before tray** — odstęp między prawą grupą a zasobnikiem.
 - **Minimum middle gap** — minimalna preferowana przerwa pomiędzy obiema grupami.
-- **Closed pinned icon size** — rozmiar ikon w prawej grupie, od 50% do 100%. Mniejsza wartość jednocześnie gęściej je układa. Po uruchomieniu aplikacji ikona wraca do 100%.
+- **Closed pinned icon size** — rozmiar zamkniętych przypiętych ikon po obu stronach, od 50% do 100%. Mniejsza wartość jednocześnie gęściej je układa. Po uruchomieniu aplikacji ikona wraca do 100%.
 - **Keep system buttons on the left** — wymusza lewą pozycję Start/Wyszukaj/Widżety/Widok zadań. Zalecane.
 
 Wartości domyślne: Left edge padding **0**, Gap after system buttons **0**, Gap before tray **8**, Minimum middle gap **48**, Closed pinned icon size **90%**. Zapisane ustawienia istniejącej instalacji pozostają zachowane. Gdy przyciski systemowe zachowują położenie Windows, prawa grupa kończy się przed prawostronnym widgetem pogody.

@@ -1,5 +1,10 @@
 # Historia zmian
 
+## 0.3.24
+
+- Dodano opcję **Running apps on the right**. Zamienia sekcje miejscami, zachowując ich wewnętrzną kolejność i skalowanie zamkniętych ikon. Domyślny układ pozostaje bez zmian. Pomysł: [magi44ken](https://github.com/artllex/TaskbarSplit/issues/2).
+- Dodano diagnostykę wykrywania elementów paska i dostępnego miejsca w logach Windhawk.
+
 ## 0.3.23
 
 - Dodano obsługę struktury paska zadań w Windows 11 build 26300. Mod rozpoznaje nową lokalizację ramki paska i zostawia miejsce na zasobnik systemowy. Dziękujemy [mgamerszone](https://github.com/artllex/TaskbarSplit/pull/1).
