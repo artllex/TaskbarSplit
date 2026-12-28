@@ -4,8 +4,8 @@
 // @description     Places running apps on the left and closed pinned apps on the right, with flexible empty space between them (Windows 11).
 // @version         0.3.18
 // @author          Arkadiusz
-// @github          https://github.com/Artllex
-// @homepage        https://github.com/Artllex/TaskbarSplit
+// @github          https://github.com/artllex
+// @homepage        https://github.com/artllex/TaskbarSplit
 // @include         explorer.exe
 // @architecture    x86-64
 // @compilerOptions -lcomctl32 -lole32 -loleaut32 -lruntimeobject
@@ -60,7 +60,7 @@
 
 Creates two dynamic application zones on the Windows 11 taskbar:
 
-![Taskbar Split: running applications on the left and closed pinned applications on the right](https://raw.githubusercontent.com/Artllex/TaskbarSplit/main/assets/taskbar-split.png)
+![Taskbar Split: running applications on the left and closed pinned applications on the right](https://raw.githubusercontent.com/artllex/TaskbarSplit/main/assets/taskbar-split.png)
 
 `[Start/System] [Running apps]  <flexible empty space>  [Closed pinned apps] [Tray/Clock]`
 
